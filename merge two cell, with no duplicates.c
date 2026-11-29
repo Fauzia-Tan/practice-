@@ -8,12 +8,12 @@ int main ()
   //read first the  both array
   for(int i=0; i <n; i++)
     {
-      scanf("%d", &a[i];
+      scanf("%d", &a[i]);
     }
 
-    for(int i=0; i <n; i++)
+    for(int i=0; i <m; i++)
     {
-      scanf("%d", &a[i];
+      scanf("%d", &b[i]);
     }
 
   //merge them with two indices, and skip no duplicates
@@ -26,15 +26,15 @@ int main ()
     { int temp;
       if( a[i] < b[j])
       {
-          merged[k++] =a[i];
+        temp =a[i++];
       }
      else if(b[j]< a[i])
      {
-       merged[k++]= b[j++];
+      temp = b[j++];
      }
      else
      {
-       merged[k++]= a[i];
+      temp= a[i];
        i++;
        j++;
        
@@ -46,16 +46,16 @@ int main ()
     }
 
   while(i < n){
-    int temp=0;
-    if( k=-0 || merged [k-1] != temp)
+    int temp= a[i++];
+    if( k==0 || merged [k-1] != temp)
     {
       merged[k++] =temp;
     }
     
   }
 while(j < m){
-    int temp=0;
-    if( k=-0 || merged [k-1] != temp)
+    int temp=b[j++];
+    if( k==0 || merged [k-1] != temp)
     {
       merged[k++] =temp;
     }
@@ -64,11 +64,11 @@ while(j < m){
 
   for(int ind=0; ind< k; ind ++)
     {
-      if(ind <0)
+      if(ind >0)
       {
         printf(" ");
       }
-      printf(" %d", merged[ind]);
+      printf("%d", merged[ind]);
     }
   return 0;
 }
