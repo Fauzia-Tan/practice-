@@ -5,7 +5,7 @@ int isPrime(int num)
   if(num <=1)
   { return 0;
   }
-  for(int j=2; j*J <=num ; j++)
+  for(int j=2; j*j <=num ; j++)
     {
       if(num % j ==0)
       {
@@ -25,11 +25,11 @@ int nearestPrime(int num)
     {
       if(num-d >=2 && isPrime(num-d))
       {
-        return= num-d;
+        return num-d;
       }
       if(isPrime(num+d))
       {
-        return=num+d;
+        return num+d;
       }
     }
   
@@ -38,31 +38,31 @@ int nearestPrime(int num)
 
 int main()
 {
-int  a[100], b[100];
+int  a[100][100];
 int n;
 //read the both matrix
   scanf("%d", &n);
   for(int i=0; i<n; i++)
     {
-      scanf("%d", &a[i])    
+      for(int j=0; j<n ;j++)
+        {
+      scanf("%d", &a[i][j]);   
+        }
     }
- for(int i=0; i<n; i++)
-    {
-      scanf("%d", &b[i])    
-    }
+
   //nearest prime|| diagonal and anti-diagonal
 
   for(int i=0; i<n; i++)
     {
       for(int j=0; j<n;j++)
         {
-          int x=a[i][j];
+          int x=a[i][j];// x is a temporary value holder
+          if( i==j || i+j ==2)
           if(!isPrime(x))
           {
-            if(nearestPrime(x))
-            {
-              a[i][j]=x;
-            }
+         
+              a[i][j]= nearestPrime(x);
+            
           }
         }
     }
@@ -72,9 +72,12 @@ int n;
   for(int i=0; i<n; i++)
     {
       for(int j=0; j<n; j++)
-        {
+        { if (j >0)
+        {printf(" ");
+        }
           printf("%d", a[i][j]);
         }
+      printf("\n");
     }
 
   return 0;
