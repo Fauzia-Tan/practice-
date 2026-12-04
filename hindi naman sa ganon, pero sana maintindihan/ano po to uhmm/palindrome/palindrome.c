@@ -13,12 +13,13 @@ int main()
   printf("Enter a number:");
   scanf("%d", &a);
   int temp=a;
+  int rev=0;
   while(a >0)
     {    digit= a % 10;
-         temp= a * 10 + digit;
+         rev= rev * 10 + digit;
          a = a /10;
     }
-  if( temp==a)
+  if( temp==rev)
   {
     printf(" is a palindrome");  
   }
