@@ -10,8 +10,10 @@ int main()
 int a[20];
 int s=20;
     scnaf("%d", &s);
-for(int i=0; i<s; i++)
-{scanf()
+
+    
+
+    
 }
 void concatenateInts(int x, int y)
 // 12
@@ -41,15 +43,7 @@ int isPalindrome(int x)
         rev= rev* 10 + digit;
           x =x / 10;
     }
-  if(temp==rev)
-  {
-  return 1; 
-}
-  else 
-  {
-      return 0;
-    printf("NONE");
-  }
+  return temp==rev;
 }
 void isFirstEvenOddInx(int x[], int y[], int s)
 {
@@ -68,6 +62,11 @@ void printPrintPalindrome(int x);
 {
     if(isPalindrome(x)
     {
-        return 1;
+        printf("%d", x);
     }    
+    else
+    {
+        printf("NONE");
+    }
+    
 }
