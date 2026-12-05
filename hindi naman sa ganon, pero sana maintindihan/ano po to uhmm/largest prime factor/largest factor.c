@@ -50,18 +50,16 @@ int main(void)
 
 long long largestFactor(long long n)
 {
-    long long factor = 2;
-
-    while (n > factor)
-    {
-        if ( n % factor==0)      // does factor divide n?
+   long long factor=2;
+    while( n> factor)
         {
-            n = n/factor;   // remove that factor
+          if( n % factor ==0)
+          {
+            n=n/factor;
+          }
+          else 
+          {factor ++;
+          }
         }
-        else
-        {
-            factor++;       // try the next number
-        }
-    }
-    return factor;
+    return factor;  
 }
