@@ -9,11 +9,17 @@ int main()
 {
 int a[20];
 int s=20;
-    scnaf("%d", &s);
-
-    
-
-    
+    int b[20];
+    scanf("%d", &s);
+for(int i=0; i<s; i++)
+    {
+        scanf("%d". &a[i]);
+    }
+    isFirstEvenOddInx(a,b,s);
+    for(int i=0; i<s/2; i++)
+        {
+            printf("%d", printPrintPalindrome(b[i]));
+        } 
 }
 void concatenateInts(int x, int y)
 // 12
@@ -24,7 +30,7 @@ void concatenateInts(int x, int y)
 {
     int temp=0;
     int result=0;
-    while( x > y )
+    while( x <=y )
     {
         temp= x * 1000;
         result= temp + y;
@@ -48,17 +54,11 @@ int isPalindrome(int x)
 void isFirstEvenOddInx(int x[], int y[], int s)
 {
     for(int i=0; i<s/2; i++)
-      { y[i]=
-        for(int j=0; j <s; j+=2)
-            {
-                x[j]= concatenateInts( x[j, x[j+1]);
-                 y[i]=x[j];
-            }
-        
+      { y[i]=concatenateInts(x[2 *i], x[2*i +1]);
       }
 }
 
-void printPrintPalindrome(int x);
+void printPrintPalindrome(int x)
 {
     if(isPalindrome(x)
     {
