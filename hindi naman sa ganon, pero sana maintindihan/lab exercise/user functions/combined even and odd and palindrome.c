@@ -18,7 +18,7 @@ for(int i=0; i<s; i++)
     isFirstEvenOddInx(a,b,s);
     for(int i=0; i<s/2; i++)
         {
-            printf("%d", printPrintPalindrome(b[i]));
+            printPrintPalindrome(b[i]));
         } 
 }
 void concatenateInts(int x, int y)
