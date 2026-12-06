@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-void concatenateInts(int x, int y);
+int concatenateInts(int x, int y);
 int isPalindrome(int x);
 void isFirstEvenOddInx(int x[], int y[], int n);
 void printPrintPalindrome(int x);
@@ -21,20 +21,21 @@ for(int i=0; i<s; i++)
             printPrintPalindrome(b[i]));
         } 
 }
-void concatenateInts(int x, int y)
+int concatenateInts(int x, int y)
 // 12
 // 134
 //12134
 // 12 * 1000= 12000
 // 12000 + 134= 12134
 {
-    int temp=0;
+    int temp=1;
     int result=0;
-    while( x <=y )
+    while(temp <=y )
     {
-        temp= x * 1000;
-        result= temp + y;
+        temp= temp * 10;
+     
     }
+       result= x*temp + y;
 return result;
 }
 
@@ -43,7 +44,7 @@ int isPalindrome(int x)
     int temp=x;
     int rev=0;
         int digit=0;
-    while x > 0)
+    while (x > 0)
     {
         digit = x % 10;
         rev= rev* 10 + digit;
