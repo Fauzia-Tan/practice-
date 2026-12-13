@@ -16,7 +16,7 @@ int main ()
     {   
      scanf("%d", &number[i]);
     }
-  printf(" Orig Array:")
+  printf(" Orig Array:");
     for(i=0; i<n; i++)
     {
       printf("%d ",number[i]);
@@ -35,13 +35,15 @@ int main ()
 }
 void reverseArray(int *arr, int size)
 {
-  int *start=arr[0];
-  int *end=arr;
+  int *start=&arr[0];
+  int *end=arr + size -1;
   int temp;
-    while (*start <*end)
+    while (start <end)
       {
         temp=*start;
         *start=*end;
-        *end=*start;
+        *end=temp;
+        start ++;
+        end--;
       }
 }
