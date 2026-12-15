@@ -7,6 +7,7 @@ why: because there is 5 vowels in education
 #include <stdlib.h>
 
 int isVowel(char c);
+void countVowels(char *str, int *count);
 int main ()
 {
        char word[] ="education";
@@ -16,21 +17,18 @@ int main ()
 }
 int isVowel(char c)
 {
-       if(c==a || c==i ||c==e||c==o||c==u)
+       if(c=='a' || c=='i' ||c=='e'||c=='o'||c=='u')
        {
               return 1;
        }
-       else
-       {
-              return 0;
-       }
+       return 0;       
 }
 
-void countVowels(int *str, int *count)
+void countVowels(char *str, int *count)
 {
-       while(int *str !='\0')
+       while(*str !='\0')
               {
-              if(isVowels(*str))
+              if(isVowel(*str))
               {
                      (*count)++;
               }
